@@ -1,0 +1,69 @@
+@font-face {
+  font-family: roboto ;
+  src: url(Roboto-VariableFont_wdth,wght.ttf) format("truetype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cerf {
+    width: 350px;
+    height: 460px;
+    border-radius: 10px;
+    background-size: cover;
+    background-image: url("image.png");
+    font-family: 'Roboto';
+    padding: 40px;
+    position: absolute;
+}
+
+.textcerf {
+    color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  letter-spacing: 0.33em;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.cerftext {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  
+}
+
+
+.button {
+    border: none;
+    outline: none;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: roboto ;
+    padding: 14px 20px;
+    border-radius: 5px;
+    color: #000000;
+    margin-top: 226px;
+    z-index: 1s;
+    font-weight: 700;
+    box-shadow: 2px 2px 4px 0 rgba(0, 29, 85, 0.25);
+    width: 126px;
+    height: 44px;
+  }
+
+  .button:hover {
+    color: #0073c4
+  }
+  .button.white {
+    background: #a4f422;
+  }
+  .button:hover {
+    box-shadow: 2px 2px 4px 0 rgba(0, 29, 85, 0.25);
+    background: #ffffff;
+    transition: 0.3s;
+    transform: translateY(-2px);
+  }
